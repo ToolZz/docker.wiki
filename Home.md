@@ -14,3 +14,6 @@ Delete the most recent commit, destroying the work you've done:
 
 ### Creating a web application with CouchDB and AngularJS
 [http://ashishware.com/CouchApp.shtml](http://ashishware.com/CouchApp.shtml)
+
+### Queue – A thread-safe FIFO implementation
+[https://pymotw.com/2/Queue/](https://pymotw.com/2/Queue/)
