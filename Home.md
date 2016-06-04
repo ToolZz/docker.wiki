@@ -11,3 +11,6 @@ Delete the most recent commit, keeping the work you've done:
 
 Delete the most recent commit, destroying the work you've done:
 `git reset --hard HEAD~1`
+
+### Creating a web application with CouchDB and AngularJS
+[http://ashishware.com/CouchApp.shtml](http://ashishware.com/CouchApp.shtml)
